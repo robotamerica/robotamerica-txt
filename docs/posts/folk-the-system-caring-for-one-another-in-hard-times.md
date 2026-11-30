@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/folk-the-system-caring-for-one-another-in-hard-times/
-- generated: 2026-11-29 15:16 UTC
+- generated: 2026-11-30 18:40 UTC
 
 ---
 
