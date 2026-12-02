@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/four-meditations-on-slowness-and-speed-for-a-time-obsessed-with-speed/
-- generated: 2026-11-30 18:40 UTC
+- generated: 2026-12-02 01:34 UTC
 
 ---
 

@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/quieter-mornings-louder-brain/
-- generated: 2026-11-30 18:39 UTC
+- generated: 2026-12-02 01:33 UTC
 
 ---
 
