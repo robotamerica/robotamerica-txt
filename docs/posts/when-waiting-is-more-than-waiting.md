@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/when-waiting-is-more-than-waiting/
-- generated: 2026-12-03 06:32 UTC
+- generated: 2026-12-04 14:29 UTC
 
 ---
 
