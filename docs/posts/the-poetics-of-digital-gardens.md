@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-poetics-of-digital-gardens/
-- generated: 2026-12-04 14:30 UTC
+- generated: 2026-12-05 15:20 UTC
 
 ---
 
