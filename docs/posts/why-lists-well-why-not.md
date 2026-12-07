@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/why-lists-well-why-not/
-- generated: 2026-12-06 15:23 UTC
+- generated: 2026-12-07 18:45 UTC
 
 ---
 
