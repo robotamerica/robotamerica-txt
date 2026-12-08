@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-poetics-of-everyday-life/
-- generated: 2026-12-07 18:45 UTC
+- generated: 2026-12-08 17:50 UTC
 
 ---
 
