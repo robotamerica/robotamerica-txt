@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/on-not-knowing/
-- generated: 2026-12-10 22:08 UTC
+- generated: 2026-12-11 23:00 UTC
 
 ---
 
