@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-revised-solarpunk-ai-manifesto/
-- generated: 2026-12-16 02:00 UTC
+- generated: 2026-12-16 16:50 UTC
 
 ---
 
