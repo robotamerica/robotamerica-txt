@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/no-digital-masters-no-digital-gods/
-- generated: 2026-12-16 16:50 UTC
+- generated: 2026-12-17 12:35 UTC
 
 ---
 
