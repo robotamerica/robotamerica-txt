@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-past-was-an-egg-we-lost-better-futures/
-- generated: 2026-12-19 11:38 UTC
+- generated: 2026-12-20 11:46 UTC
 
 ---
 
