@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/links/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:17 UTC
 
 ---
 
@@ -10,7 +10,7 @@
 * [about me 🪪🗂️](https://kmrowe.info)
 * [poetry 📖✒️](https://kmrowe.me)
 * [photography 📸](https://kmnada.site)
-* [photos+art 📷🖼️](https://kmnada.page)
+* [photos+art 📷🖼️](https://kmnada.bearblog.dev)
 * [pedagogy 👨‍🏫](https://unexpected.quest)
 * [the grove 🌳](https://404commons.com/)
 * [anarchive 🏴](https://anarchive.surge.sh)

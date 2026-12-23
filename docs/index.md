@@ -2,12 +2,14 @@
 
 - seed (posts): https://robotameri.ca/archive/
 - seed (pages): https://robotameri.ca/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:17 UTC
 
 ---
 
 ## pages
+- [blog.md](pages/blog.md) — https://robotameri.ca/blog/
 - [archive.md](pages/archive.md) — https://robotameri.ca/archive/
+- [about.md](pages/about.md) — https://robotameri.ca/about/
 - [links.md](pages/links.md) — https://robotameri.ca/links/
 - [tools.md](pages/tools.md) — https://robotameri.ca/tools/
 - [manifesto.md](pages/manifesto.md) — https://robotameri.ca/manifesto/

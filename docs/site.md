@@ -2,11 +2,295 @@
 
 - seed (posts): https://robotameri.ca/archive/
 - seed (pages): https://robotameri.ca/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:17 UTC
 
 This is a machine-generated Markdown mirror of robotameri.ca.
 
 ---
+
+
+---
+
+## https://robotameri.ca/blog/
+
+# robotamerica — text mirror
+
+- source: https://robotameri.ca/blog/
+- generated: 2026-12-23 13:17 UTC
+
+---
+
+* *19 Nov, 2026*
+  [a quick trip](https://robotameri.ca/a-quick-trip/)
+* *05 Nov, 2026*
+  [forty-four](https://robotameri.ca/forty-four/)
+* *19 Oct, 2026*
+  [scrap language part 2](https://robotameri.ca/scrap-language-part-2/)
+* *14 Oct, 2026*
+  [scrap language part one](https://robotameri.ca/scrap-language-part-one/)
+* *30 Sep, 2026*
+  [redesign to write](https://robotameri.ca/redesign-to-write/)
+* *08 Sep, 2026*
+  [i can adh-do it!](https://robotameri.ca/i-can-adh-do-it/)
+* *19 Aug, 2026*
+  [suddenly anxious causing clumsy moments](https://robotameri.ca/suddenly-anxious-causing-clumsy-moments/)
+* *14 Aug, 2026*
+  [crickets carry a lovely sound](https://robotameri.ca/crickets-carry-a-lovely-sound/)
+* *12 Aug, 2026*
+  [just an update](https://robotameri.ca/just-an-update/)
+* *30 Jul, 2026*
+  [black snow](https://robotameri.ca/black-snow/)
+* *29 Jul, 2026*
+  [a short reading list](https://robotameri.ca/a-short-reading-list/)
+* *27 Jul, 2026*
+  [just living over here](https://robotameri.ca/just-living-over-here/)
+* *24 Jul, 2026*
+  [regressive transhumanism [or how the algorithms shape us]](https://robotameri.ca/regressive-transhumanism-or-how-the-algorithms-shape-us/)
+* *16 Jul, 2026*
+  [cat catching birds](https://robotameri.ca/cat-catching-birds/)
+* *09 Jul, 2026*
+  [quieter mornings, louder brain](https://robotameri.ca/quieter-mornings-louder-brain/)
+* *05 Jul, 2026*
+  [uninspired photowalk inspiring changes](https://robotameri.ca/uninspired-photowalk-inspiring-changes/)
+* *02 Jul, 2026*
+  [little tasks](https://robotameri.ca/little-tasks/)
+* *19 Jun, 2026*
+  [myth building in 100 posts 🤖💯](https://robotameri.ca/myth-building-in-100-posts/)
+* *13 Jun, 2026*
+  [do i miss cereal?](https://robotameri.ca/do-i-miss-cereal/)
+* *12 Jun, 2026*
+  [ebb and flow](https://robotameri.ca/ebb-and-flow/)
+* *11 Jun, 2026*
+  [leaks](https://robotameri.ca/leaks/)
+* *09 Jun, 2026*
+  [sprouts](https://robotameri.ca/sprouts/)
+* *08 Jun, 2026*
+  [the creek is seasonal](https://robotameri.ca/the-creek-is-seasonal/)
+* *07 Jun, 2026*
+  [weekend blur](https://robotameri.ca/weekend-blur/)
+* *06 Jun, 2026*
+  [when waiting is more than waiting](https://robotameri.ca/when-waiting-is-more-than-waiting/)
+* *05 Jun, 2026*
+  [my bear blog evolution](https://robotameri.ca/my-bear-blog-evolution/)
+* *05 Jun, 2026*
+  [a little less online a little more living](https://robotameri.ca/a-little-less-online-a-little-more-living/)
+* *04 Jun, 2026*
+  [the past was an egg, we lost better futures](https://robotameri.ca/the-past-was-an-egg-we-lost-better-futures/)
+* *03 Jun, 2026*
+  [quick and non-fickle-pickles](https://robotameri.ca/quick-and-non-fickle-pickles/)
+* *02 Jun, 2026*
+  [a dog under the bed](https://robotameri.ca/a-dog-under-the-bed/)
+* *01 Jun, 2026*
+  [the economy of indifference](https://robotameri.ca/the-economy-of-indifference/)
+* *28 May, 2026*
+  [crickets](https://robotameri.ca/crickets/)
+* *27 May, 2026*
+  [happy tired](https://robotameri.ca/happy-tired/)
+* *22 May, 2026*
+  [ick-mode](https://robotameri.ca/ick-mode/)
+* *22 May, 2026*
+  [rain rain rain ⛈️](https://robotameri.ca/rain-rain-rain/)
+* *17 May, 2026*
+  [antigallery](https://robotameri.ca/antigallery/)
+* *15 May, 2026*
+  [the cicada hunter](https://robotameri.ca/the-cicada-hunter/)
+* *14 May, 2026*
+  [snack the planet!](https://robotameri.ca/snack-the-planet/)
+* *13 May, 2026*
+  [standard weekly meals](https://robotameri.ca/standard-weekly-meals/)
+* *12 May, 2026*
+  [a little slop for thought](https://robotameri.ca/a-little-slop-for-thought/)
+* *10 May, 2026*
+  [snapping photos 📷](https://robotameri.ca/snapping-photos/)
+* *09 May, 2026*
+  [el sábado feedo reado!](https://robotameri.ca/el-sabado-feedo-reado/)
+* *08 May, 2026*
+  [music 🎧](https://robotameri.ca/music/)
+* *06 May, 2026*
+  [cheese 🧀](https://robotameri.ca/cheese/)
+* *05 May, 2026*
+  [exercises in living](https://robotameri.ca/exercises-in-living/)
+* *03 May, 2026*
+  [care as outlaw behaviour](https://robotameri.ca/care-as-outlaw-behaviour/)
+* *01 May, 2026*
+  [may day and thinking about water](https://robotameri.ca/may-day-and-thinking-about-water/)
+* *30 Apr, 2026*
+  [a month of poetry](https://robotameri.ca/a-month-of-poetry/)
+* *29 Apr, 2026*
+  [what is robotamerica?](https://robotameri.ca/what-is-robotamerica/)
+* *28 Apr, 2026*
+  [my colour scheme](https://robotameri.ca/my-colour-scheme/)
+* *27 Apr, 2026*
+  [re: thoughts on minimalism [by pinewind 🌲💨]](https://robotameri.ca/re-thoughts-on-minimalism-by-pinewind/)
+* *27 Apr, 2026*
+  [whoami: a mostly unfancy bio](https://robotameri.ca/whoami-a-mostly-unfancy-bio/)
+* *26 Apr, 2026*
+  [vibing on the open web](https://robotameri.ca/vibing-on-the-open-web/)
+* *24 Apr, 2026*
+  [springtime feels](https://robotameri.ca/springtime-feels/)
+* *23 Apr, 2026*
+  [the poetics of everyday life](https://robotameri.ca/the-poetics-of-everyday-life/)
+* *22 Apr, 2026*
+  [a jot ecology](https://robotameri.ca/a-jot-ecology/)
+* *21 Apr, 2026*
+  [routine and place](https://robotameri.ca/routine-and-place/)
+* *20 Apr, 2026*
+  [organised chaos](https://robotameri.ca/organised-chaos/)
+* *20 Apr, 2026*
+  [the text cursor zoo ░](https://robotameri.ca/the-text-cursor-zoo/)
+* *19 Apr, 2026*
+  [preparing for a real garden 🌱](https://robotameri.ca/preparing-for-a-real-garden/)
+* *18 Apr, 2026*
+  [toastless test](https://robotameri.ca/toastless-test/)
+* *17 Apr, 2026*
+  [busy bodies, being busybodies](https://robotameri.ca/busy-bodies-being-busybodies/)
+* *14 Apr, 2026*
+  [four meditations on slowness and speed for a time obsessed with speed](https://robotameri.ca/four-meditations-on-slowness-and-speed-for-a-time-obsessed-with-speed/)
+* *12 Apr, 2026*
+  [~putter mode](https://robotameri.ca/putter-mode/)
+* *10 Apr, 2026*
+  [new things i don't really want](https://robotameri.ca/new-things-i-dont-really-want/)
+* *08 Apr, 2026*
+  [morning treats](https://robotameri.ca/morning-treats/)
+* *08 Apr, 2026*
+  [an internet of gibberish](https://robotameri.ca/internet-gibberish/)
+* *06 Apr, 2026*
+  [50 logs/posts on bear blog !!!](https://robotameri.ca/50-logsposts-on-bear-blog/)
+* *04 Apr, 2026*
+  [solarpunkifying our home](https://robotameri.ca/solarpunkifying-our-home/)
+* *02 Apr, 2026*
+  [robobestiary](https://robotameri.ca/robobestiary/)
+* *01 Apr, 2026*
+  [no digital masters, no digital gods](https://robotameri.ca/no-digital-masters-no-digital-gods/)
+* *29 Mar, 2026*
+  [busy week, short list](https://robotameri.ca/busy-week-short-list/)
+* *28 Mar, 2026*
+  [tired body, tired mind](https://robotameri.ca/tired-body-tired-mind/)
+* *26 Mar, 2026*
+  [be critical, have fun, don't cry ;)](https://robotameri.ca/new-post/)
+* *25 Mar, 2026*
+  [rssprint [re: i print my websites ...]](https://robotameri.ca/rssprint-re-i-print-my-websites/)
+* *24 Mar, 2026*
+  [my work-based toolkit 🧰](https://robotameri.ca/my-work-based-toolkit/)
+* *24 Mar, 2026*
+  [robotamerica abridged](https://robotameri.ca/robotamerica-abridged/)
+* *23 Mar, 2026*
+  [why lists? well, why not?](https://robotameri.ca/why-lists-well-why-not/)
+* *22 Mar, 2026*
+  [morning folk 🌞](https://robotameri.ca/morning-folk/)
+* *21 Mar, 2026*
+  [the techno-animist](https://robotameri.ca/the-techno-animist/)
+* *20 Mar, 2026*
+  [the carrier bag](https://robotameri.ca/the-carrier-bag/)
+* *19 Mar, 2026*
+  [the craft](https://robotameri.ca/the-craft/)
+* *19 Mar, 2026*
+  [the plot](https://robotameri.ca/the-plot/)
+* *17 Mar, 2026*
+  [a new aesthetic and feel](https://robotameri.ca/a-new-aesthetic-and-feel/)
+* *11 Mar, 2026*
+  [html poetics](https://robotameri.ca/html-poetics/)
+* *10 Mar, 2026*
+  [diaryland memories](https://robotameri.ca/diaryland-memories/)
+* *09 Mar, 2026*
+  [information fatigue first aid ⛑️](https://robotameri.ca/information-fatigue-first-aid/)
+* *08 Mar, 2026*
+  [a guestbook experiment](https://robotameri.ca/a-guestbook-experiment/)
+* *07 Mar, 2026*
+  [interrupt the feed](https://robotameri.ca/interrupt-the-feed/)
+* *06 Mar, 2026*
+  [i made a digital garden](https://robotameri.ca/i-made-a-digital-garden/)
+* *03 Mar, 2026*
+  [how termux saved me from my doomscrolling addiction](https://robotameri.ca/how-termux-saved-me-from-my-doomscrolling-addiction/)
+* *02 Mar, 2026*
+  [on craft [ or how i set my type by hand, but also use ai ] or a mindful reaction to 'AI is NOT better than you'](https://robotameri.ca/on-craft-or-how-i-set-my-type-by-hand-but-also-use-ai/)
+* *01 Mar, 2026*
+  [on not knowing](https://robotameri.ca/on-not-knowing/)
+* *28 Feb, 2026*
+  [tool farming 🛠️🌱](https://robotameri.ca/tool-farming/)
+* *27 Feb, 2026*
+  [iamai](https://robotameri.ca/iamai/)
+* *26 Feb, 2026*
+  [ritual, routine, reward, remorse, and rejoice](https://robotameri.ca/ritual-routine-reward-remorse-and-rejoice/)
+* *24 Feb, 2026*
+  [analogue love](https://robotameri.ca/analogue-love/)
+* *23 Feb, 2026*
+  [a soft stack ecology 🌱 (what is that?)](https://robotameri.ca/a-soft-stack-ecology-what-is-that/)
+* *19 Feb, 2026*
+  [a [revised] solarpunk ai manifesto](https://robotameri.ca/a-revised-solarpunk-ai-manifesto/)
+* *17 Feb, 2026*
+  [the joy and intimacy of journaling (with neovim)](https://robotameri.ca/the-joy-and-intimacy-of-journaling-with-neovim/)
+* *14 Feb, 2026*
+  [the curious case for lowercase writing](https://robotameri.ca/the-curious-case-for-lowercase-writing/)
+* *09 Feb, 2026*
+  [list ▴ archive ▴ index :: but do so publicly](https://robotameri.ca/list-archive-index-but-do-so-publicly/)
+* *06 Feb, 2026*
+  [conscious media consumption](https://robotameri.ca/conscious-media-consumption/)
+* *05 Feb, 2026*
+  [a little bash wrapper for mpv or conscious media consumption part 1](https://robotameri.ca/a-little-bash-wrapper-for-mpv-or-conscious-media-consumption-part-1/)
+* *01 Feb, 2026*
+  [re: My blogging workflow](https://robotameri.ca/re-my-blogging-workflow/)
+* *29 Jan, 2026*
+  [special.fish 🎏](https://robotameri.ca/specialfish/)
+* *15 Jan, 2026*
+  [Folk the System: Caring for One Another in Hard Times](https://robotameri.ca/folk-the-system-caring-for-one-another-in-hard-times/)
+* *14 Jan, 2026*
+  [conceptual coding and the dev dérive: a philosophical distancing from vibe coding (yep, in that pejorative sense)](https://robotameri.ca/conceptual-coding-and-the-dev-derive-a-philosophical-distancing-from-vibe-coding-yep-in-that-pejorative-sense/)
+* *31 Dec, 2025*
+  [the internet is becoming a digital desert](https://robotameri.ca/the-internet-is-becoming-a-digital-desert/)
+* *13 Nov, 2025*
+  [intermittent posting](https://robotameri.ca/intermittent-posting/)
+* *21 Oct, 2025*
+  [experimental blogging](https://robotameri.ca/experimental-blogging/)
+* *15 Oct, 2025*
+  [digital ecologies](https://robotameri.ca/digital-ecologies/)
+* *02 Oct, 2025*
+  [the first grove 🌳](https://robotameri.ca/the-first-grove/)
+* *27 Sep, 2025*
+  [a solarpunk ai manifesto](https://robotameri.ca/solar-punk-ai-manifesto/)
+* *24 Sep, 2025*
+  [solarsocial](https://robotameri.ca/solarsocial/)
+* *22 Sep, 2025*
+  [the poetics of digital gardens](https://robotameri.ca/the-poetics-of-digital-gardens/)
+* *20 Sep, 2025*
+  [a poet-technologist](https://robotameri.ca/a-poet-technologist/)
+
+[#potofhoney](https://robotameri.ca/blog/?q=pot-of-honey)
+[#ai](https://robotameri.ca/blog/?q=ai)
+[#art](https://robotameri.ca/blog/?q=art)
+[#blogging](https://robotameri.ca/blog/?q=blogging)
+[#bpnichol](https://robotameri.ca/blog/?q=bpnichol)
+[#carrier-bag](https://robotameri.ca/blog/?q=carrier-bag)
+[#commons tech](https://robotameri.ca/blog/?q=commons%20tech)
+[#craft](https://robotameri.ca/blog/?q=craft)
+[#decentralisation](https://robotameri.ca/blog/?q=decentralisation)
+[#decentralised ai](https://robotameri.ca/blog/?q=decentralised%20ai)
+[#digital ecology](https://robotameri.ca/blog/?q=digital%20ecology)
+[#digital gardens](https://robotameri.ca/blog/?q=digital%20gardens)
+[#ecology](https://robotameri.ca/blog/?q=ecology)
+[#esteban-valdes](https://robotameri.ca/blog/?q=esteban-valdes)
+[#experimental blogging](https://robotameri.ca/blog/?q=experimental%20blogging)
+[#fictional nonfiction](https://robotameri.ca/blog/?q=fictional%20nonfiction)
+[#gathering](https://robotameri.ca/blog/?q=gathering)
+[#gertrude-stein](https://robotameri.ca/blog/?q=gertrude-stein)
+[#le-guin](https://robotameri.ca/blog/?q=le-guin)
+[#letterpress](https://robotameri.ca/blog/?q=letterpress)
+[#mimeograph](https://robotameri.ca/blog/?q=mimeograph)
+[#plot-logic](https://robotameri.ca/blog/?q=plot-logic)
+[#poetry](https://robotameri.ca/blog/?q=poetry)
+[#post-social media](https://robotameri.ca/blog/?q=post-social%20media)
+[#small-tech](https://robotameri.ca/blog/?q=small-tech)
+[#social media](https://robotameri.ca/blog/?q=social%20media)
+[#solar energy](https://robotameri.ca/blog/?q=solar%20energy)
+[#solarpunk](https://robotameri.ca/blog/?q=solarpunk)
+[#solarsocial](https://robotameri.ca/blog/?q=solarsocial)
+[#sylvia-wynter](https://robotameri.ca/blog/?q=sylvia-wynter)
+[#technology](https://robotameri.ca/blog/?q=technology)
+[#tools](https://robotameri.ca/blog/?q=tools)
+[#weblog](https://robotameri.ca/blog/?q=weblog)
+[#william-morris](https://robotameri.ca/blog/?q=william-morris)
+[#writing](https://robotameri.ca/blog/?q=writing)
+[#zine](https://robotameri.ca/blog/?q=zine)
 
 
 ---
@@ -16,7 +300,7 @@ This is a machine-generated Markdown mirror of robotameri.ca.
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/archive/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:17 UTC
 
 ---
 
@@ -272,12 +556,30 @@ This is a machine-generated Markdown mirror of robotameri.ca.
 
 ---
 
+## https://robotameri.ca/about/
+
+# robotamerica — text mirror
+
+- source: https://robotameri.ca/about/
+- generated: 2026-12-23 13:17 UTC
+
+---
+
+another bed in my digital garden where you will find:
+
+**thoughts (sometimes unfinished)**, **light journaling**, **philosophical development + documentation**, **tech projects** (usually small personal tools i make and use), and a bunch of other **blablabla**.
+
+robotamerica is just one of my personalities. Just one bed in my garden. if you want to explore more of my personalities and garden check out my [links](https://robotameri.ca/links).
+
+
+---
+
 ## https://robotameri.ca/links/
 
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/links/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:17 UTC
 
 ---
 
@@ -286,7 +588,7 @@ This is a machine-generated Markdown mirror of robotameri.ca.
 * [about me 🪪🗂️](https://kmrowe.info)
 * [poetry 📖✒️](https://kmrowe.me)
 * [photography 📸](https://kmnada.site)
-* [photos+art 📷🖼️](https://kmnada.page)
+* [photos+art 📷🖼️](https://kmnada.bearblog.dev)
 * [pedagogy 👨‍🏫](https://unexpected.quest)
 * [the grove 🌳](https://404commons.com/)
 * [anarchive 🏴](https://anarchive.surge.sh)
@@ -307,7 +609,7 @@ This is a machine-generated Markdown mirror of robotameri.ca.
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/tools/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:17 UTC
 
 ---
 
@@ -315,84 +617,92 @@ This is a machine-generated Markdown mirror of robotameri.ca.
 
 ---
 
-i operate a **three-node system** with clear roles, boundaries, and strengths. each machine/tool does what it’s best at, and i try to resist the temptation to make any one do everything.
+i operate a **five-node system** with clear roles, boundaries, and strengths. each machine does what it's best at, and i try to resist the temptation to make any one do everything.
 
 these nodes each express **continuity, control, and care**.
+
+**what changed:** i started building the layer between me and the machines. my phone and tablet now run **ghost**, a home screen i made myself. my mac is dressed to match. a plain folder of text files keeps them in step.
+
+---
+
+## ghost :: the shared layer
+
+**role:** one look, one set of notes, across every screen i carry
+
+ghost began as an android launcher and grew into a small family of tools. it has no accounts, no analytics, and no android studio.
+
+* [ghost ⇲](https://github.com/robotamerica/ghost): android launcher. a small java shell around one local html file
+* **ghost keys:** my own on-screen keyboard, with prediction, autocorrect, and voice in english and spanish
+* **ghost os:** ghost baked into a clean android build for my tablet
+* **ghost desk:** the same look on my mac
+* **ghost display:** turns the tablet into a second screen for the mac over usb-c
+* **zettelmind:** my `dotmd` neovim notes as an android app
+* **leaf:** a reader for web pages, feeds, epub, and pdf, with a zine press inside
+
+**how it syncs:** [syncthing ⇲](https://syncthing.net) carries one folder of plain files between devices. no cloud in the middle.
 
 ---
 
 ## machine 1 :: macbook air (m1) :: 🪪 robotamerica
 
-**role:** mobile command node · writing · coordination · remote control
+**role:** mobile command node · writing · coordination · build bench
+
+![spec card for my macbook air](https://bear-images.sfo2.cdn.digitaloceanspaces.com/robotamerica/tools-macbook-air.webp)
 
 ### hardware
 
 * **model:** macbook air (m1, 2020)
 * **architecture:** apple silicon (arm64)
 * **ram:** 8 gb unified
-* **storage:** ssd
 * **thermals:** fanless and silent
 * **battery:** all-day, reliable under writing + cli workloads
 
 ### operating system
 
 * **macos:** tahoe
-* **approach:** stability first, minimal friction, predictable behavior
+* **approach:** stability first, minimal friction, predictable behaviour
 
-### window management
+### desktop & window management
 
-* **yabai** — tiling window manager (manual + bsp hybrid)
-* **skhd** — keyboard control layer
-* **simplebar / übersicht** — lightweight status feedback
-* **spaces** — semantic separation by task, not by app
+* **ghost desk:** plain text and paper looks, with a pop-up dock and search bar in place of apple's
+* **yabai:** tiling window manager (manual + bsp hybrid)
+* **skhd:** keyboard control layer
+* **spaces:** separated by task, not by app
 
 ### terminal & cli
 
-* **iterm2** — primary terminal
-* **shell:** zsh
-* **core tools:**
-  + `git`
-  + `ripgrep`
-  + `fd`
-  + `bat`
-  + `fzf`
-  + `htop`
-  + `tree`
-  + `jq`
+* **iterm2** + **zsh**
+* **core tools:** `git` `gh` `ripgrep` `fd` `bat` `fzf` `htop` `tree` `jq`
 * **remote work:** ssh daily driver (mac → linux box)
 * **package manager:** homebrew (kept intentionally lean)
 
-### browser
-
-* **firefox**
-
 ### writing & editing
 
-* **neovim** — writing, notes, config edits
-* **ovipoet** — creative / poetic mode nvim writing environment based on oviwrite
-* **dotmd.nvim** — zettelkasten-style field notes and journaling environment
-* **bear blog** — online drafting and publishing
+* **neovim:** writing, notes, config edits
+* **ovipoet:** poetic writing environment, based on oviwrite
+* **dotmd.nvim:** zettelkasten-style field notes and journaling
+* **vs code:** bigger builds
+* **bear blog:** drafting and publishing
 * **markdown-first workflow**
 
 ### creative & utility tools
 
-* **imagemagick**
-* **ffmpeg**
-* **pandoc**
-* **pdf tooling** (preview + cli)
-* **lightroom**
-* **gimp**
+* **imagemagick**, **ffmpeg**, **pandoc**
+* **lightroom**, **gimp**
 * **mpv**
+* **firefox**
 
 ### how i use this machine
 
-this machine is my **modular reliable wayfaring layer.** it is quiet, efficient, always at the ready.
+this machine is my **modular reliable wayfaring layer.** it is quiet, efficient, always at the ready. it is also where the other nodes get built.
 
 ---
 
 ## machine 2 :: hp t740 (arch linux + hyde) :: 🪪 archforest
 
 **role:** anchored workstation · systems lab · spatial and visual thinking
+
+![spec card for my hp t740](https://bear-images.sfo2.cdn.digitaloceanspaces.com/robotamerica/tools-hp-t740.webp)
 
 ### hardware
 
@@ -401,162 +711,176 @@ this machine is my **modular reliable wayfaring layer.** it is quiet, efficient,
 * **ram:** 6 gb ddr4
 * **storage:** nvme ssd
 * **gpu:** integrated vega
-* **power profile:** efficient, server-capable
 * **form factor:** silent, durable, desk-friendly
 
 ### operating system
 
-* **arch linux**
-* **init:** systemd
-* **filesystem:** btrfs
-* **snapshots:** snapper
-
-### browser
-
-* **firefox**
+* **arch linux** with systemd
+* **filesystem:** btrfs, with snapper snapshots
 
 ### desktop & window management
 
-* **hyprland** — wayland compositor
-* **hyde project** — curated arch/hyprland ecosystem (decoupled + (re)customised + owned)
-* **waybar** — custom-scaled and themed
-* **hyprlock / hypridle** — tuned to avoid surprise hibernation and sleep
+* **hyprland:** wayland compositor
+* **hyde project:** curated arch/hyprland ecosystem (decoupled + (re)customised + owned)
+* **waybar:** custom-scaled and themed
+* **hyprlock / hypridle:** tuned to avoid surprise hibernation and sleep
 * **theming:** hyde/wallbash-driven palettes, solarpunk bias
 
 ### terminal & cli
 
-* **kitty**
-* **shell:** zsh
-* **prompt:** starship (restrained)
-* **core tools:**
-  + `neovim`
-  + `git`
-  + `fastfetch`
-  + `cava`
-  + `sl`
-  + `btop`
-  + `grep`
-  + `fd`
-  + `jq`
-  + `tree`
+* **kitty** + **zsh** + **starship** (restrained)
+* **core tools:** `neovim` `git` `fastfetch` `cava` `sl` `btop` `grep` `fd` `jq` `tree`
+* **calendar:** `khal` + `vdirsyncer`, with desktop notifications
 * **arch tooling:** `pacman`, `yay`
 * **system control:** `hydectl`, systemd units
 
 ### editors & development
 
-* **neovim (multiple profiles)**
-  + main `nvim`
-  + **ovipoet** writing env.
-  + **dotmd** journal / task mngmnt.
-* **web & scripting:**
-  + html / css / javascript
-  + leaflet.js
-  + bash / zsh
-* **mapping & gis:**
-  + qgis
-  + ogr2ogr
-  + mapshaper
-  + geojson / kml workflows
-  + leaflet
-  + html
+* **neovim (multiple profiles):** main `nvim`, **ovipoet** for writing, **dotmd** for journal and tasks
+* **web & scripting:** html / css / javascript, leaflet.js, bash / zsh, python
+* **mapping & gis:** qgis, ogr2ogr, mapshaper, geojson / kml workflows
 
 ### visual & audio experiments
 
 * cli animations (vhs)
 * **strudel** for generative sound
 * ansi / crt aesthetics
-* lightroom
 
 ### networking
 
 * ssh server
 * tailscale
-* server-adjacent workloads
 * copyparty
 
 ### how i use this machine
 
 this is my **digital workshop**.  
-it’s expressive, configurable, and sometimes a little wild (by design).
+it's expressive, configurable, and sometimes a little wild (by design).
 
 ---
 
-## machine 3 — android phone (aio launcher + termux) :: 🪪 mini-robotamerica
+## machine 3 :: pixel 8 pro (ghost + termux) :: 🪪 mini-robotamerica
 
 **role:** pocket terminal · ambient computing · capture + continuity
 
-this phone isn’t a distraction slab. it’s a **portable interface** into my system — lightweight, always on me, and tiny but powerful.
+this phone isn't a distraction slab. it's a **portable interface** into my system: lightweight, always on me, and tiny but powerful.
 
 ### hardware
 
 * **model:** pixel 8 pro
 * **processor:** google tensor g3
 * **ram:** 12 gb
-* **storage:** 128 gb / 256 gb / 512 gb / 1 tb
-* **resolution:** 2992 × 1344 (ltpo oled, 1–120 hz)
 * **battery posture:** all-day with disciplined use
-
-### operating system
-
-* **android:** 15
-* **ui:** pixel ui (stock android)
-* **kernel:** upstream android common kernel (6.1.x series)
 
 ### launcher & interface
 
-* **aio launcher** — single-scroll, information-dense home screen
-* **philosophy:** glanceable data over visual noise
-* **widgets:** time, weather, notes, calendar, tasks
-* **interaction style:** vertical, textual, intentional
+* **ghost:** replaced aio launcher as my home screen
+* **modules:** clock and weather, system meters, switches, now playing, notifications, feeds, jots, today, patchbay
+* **tty0:** a pop-up terminal for finding and opening apps by name
+* **ghost keys:** the keyboard, in the same style
+
+**three faces:** hardware (dials, leds, patch cables), plain text, and plain paper.
+
+![ghost on a phone in its hardware, plain text, and plain paper looks](https://bear-images.sfo2.cdn.digitaloceanspaces.com/robotamerica/tools-ghost-faces.webp)
 
 ### terminal & cli
 
-* **termux** — primary reason this phone matters
-* **shell:** zsh
-* **core tools:**
-  + `git`
-  + `neovim`
-    - `dotmd journal / task mngmnt.` + `ovipoet writing env.`
-  + `ripgrep`
-  + `fd`
-  + `jq`
-  + `htop`
-  + `tree`
-  + `tgpt`
-* **writing:** markdown notes, quick edits, drafts
+* **termux** + **zsh**
+* **core tools:** `git` `neovim` `ripgrep` `fd` `jq` `htop` `tree` `tgpt`
+* **newsboat:** indie and bear blog feeds
+* **openbook:** my little ebook picker (`fzf` + `epy`)
 * **ssh:** remote access into my arch box
-* **use case:** capture, patch, inspect, push from anywhere
-
-### writing & capture
-
-* quick notes
-* field observations
-* idea fragments
-* config edits in a pinch
-* publishing handoffs to other machines
 
 ### how i use this machine
 
 my phone is my **ambient node**.  
 it fills the gaps between desks, walks, buses, and waiting rooms.
 
-it’s not here to replace my computers. instead, it’s here to **keep the system continuous** when i’m away from them.
+a jot made here lands on the mac as a text file. it's not here to replace my computers. instead, it's here to **keep the system continuous** when i'm away from them.
+
+---
+
+## machine 4 :: galaxy tab a7 lite (ghost os) :: 🪪 ghost-tab
+
+**role:** writing slate · reader · second screen
+
+![ghost on the tablet in plain paper](https://bear-images.sfo2.cdn.digitaloceanspaces.com/robotamerica/tools-ghost-tablet.webp)
+
+samsung's software made this cheap little tablet crawl. so in december 2026 i unlocked it, wiped it, and put my own system on it.
+
+### hardware
+
+* **model:** samsung galaxy tab a7 lite (sm-t220, wi-fi)
+* **ram:** 3 gb
+* **storage:** 32 gb
+* **screen:** 8.7 inches, 1340 × 800
+
+### operating system
+
+* **ghost os:** lineageos 21 (android 14) with ghost built in
+* **my own:** home screen, keyboard, boot animation, lock screen, system colours, and sounds
+
+### what runs on it
+
+* **zettelmind:** notes and journal, same keys and prompts as my neovim setup
+* **leaf:** reading, clipping, and printing zine booklets
+* **work:** desktop web apps in a thin side rail, with a hop to firefox
+* **termux:** the same cli as my phone
+* **ghost display:** a second screen for the mac, with touch
+
+![zettelmind, my notes app, on its start screen](https://bear-images.sfo2.cdn.digitaloceanspaces.com/robotamerica/tools-zettelmind.webp)
+![leaf, my reader, open to walden](https://bear-images.sfo2.cdn.digitaloceanspaces.com/robotamerica/tools-leaf.webp)
+
+### how i use this machine
+
+this is my **slow node**. i write on it, read on it, and lean it beside the mac when i need more room.
+
+---
+
+## machine 5 :: anbernic rg40xxv (knulli + arch)
+
+**role:** handheld · experiment · proof that it can be done
+
+* **system:** knulli for games, arch linux in a chroot for everything else
+* **dotmd-terminal:** a terminal i wrote in python and pygame so neovim runs on the handheld's screen
+* **controls:** gamepad buttons mapped to keys
+* **looks:** onedark and e-paper
+
+### how i use this machine
+
+this is my **play node**. nobody needs a zettelkasten on a game console. i have one anyway.
+
+---
+
+## small tools i made
+
+most of these are single scripts. they do one job and i can fix them myself.
+
+* **boom:** music in the terminal (`mpv` + `yt-dlp` + `fzf`)
+* **rssprint:** turns rss feeds into printable, foldable booklets
+* **audiovis:** terminal audio visualiser
+* **today / tomorrow:** my calendar, printed in the terminal
+* **impose2up / impose4up:** arranges pdf pages for folding into zines
+* **wc26:** a world cup 2026 scoreboard for the terminal
+* **slack nvim:** dresses slack up like neovim, mode bar and all
+* **claude bbs-crt:** dresses claude up like an old bbs
 
 ---
 
 ## the pattern
 
-* **macbook air (m1)**  
-  → continuity, writing, travel, coordination
+* **macbook air (m1)** → continuity, writing, travel, building
+* **hp t740 (arch + hyde)** → experimentation, systems thinking, spatial work
+* **pixel 8 pro (ghost + termux)** → ambient access, capture, pocket-scale computing
+* **tab a7 lite (ghost os)** → slow writing, reading, second screen
+* **rg40xxv (knulli + arch)** → play
 
-* **hp t740 (arch + hyde)**  
-  → experimentation, systems thinking, spatial work, aesthetic + productivity control
+---
 
-* **android (aio launcher + termux)**  
-  → ambient access, capture, pocket-scale computing
+i'm not chasing "one perfect setup."  
+instead i'm maintaining a **small, intentional computing ecology** where each node has its role and does it well. productivity isn't a core goal. flexibility is, because it is what fuels freedom, mobility, and creativity.
 
-i’m not chasing “one perfect setup.”  
-instead i’m maintaining a **small, intentional computing ecology** where each node has its role and does it well. flexibility is the overarching theme and productivity isn't a core goal; instead, it is the flexibility of this computing ecology that promotes and fuels freedom, mobility, and creativity.
+making my own tools has only deepened that. when something breaks, i know where it lives.
 
 
 ---
@@ -566,7 +890,7 @@ instead i’m maintaining a **small, intentional computing ecology** where each 
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/manifesto/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -643,7 +967,7 @@ everything can be stripped down to the bare essentials. [here](https://robotamer
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-quick-trip/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -669,7 +993,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/forty-four/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -695,7 +1019,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/scrap-language-part-2/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -729,7 +1053,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/scrap-language-part-one/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -765,7 +1089,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/redesign-to-write/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -787,7 +1111,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/i-can-adh-do-it/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -815,7 +1139,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/suddenly-anxious-causing-clumsy-moments/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -845,7 +1169,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/crickets-carry-a-lovely-sound/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -871,7 +1195,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/just-an-update/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -895,7 +1219,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/black-snow/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -921,7 +1245,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-short-reading-list/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -948,7 +1272,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/just-living-over-here/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -978,7 +1302,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/regressive-transhumanism-or-how-the-algorithms-shape-us/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1004,7 +1328,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/cat-catching-birds/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1028,7 +1352,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/quieter-mornings-louder-brain/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1054,7 +1378,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/uninspired-photowalk-inspiring-changes/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1082,7 +1406,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/little-tasks/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1108,7 +1432,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/myth-building-in-100-posts/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1135,7 +1459,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/do-i-miss-cereal/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1159,7 +1483,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/ebb-and-flow/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1191,7 +1515,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/leaks/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1215,7 +1539,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/sprouts/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1241,7 +1565,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-creek-is-seasonal/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1267,7 +1591,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/weekend-blur/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1293,7 +1617,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/when-waiting-is-more-than-waiting/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1317,7 +1641,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/my-bear-blog-evolution/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1407,7 +1731,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-little-less-online-a-little-more-living/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1431,7 +1755,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-past-was-an-egg-we-lost-better-futures/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1459,7 +1783,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/quick-and-non-fickle-pickles/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1483,7 +1807,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-dog-under-the-bed/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1509,7 +1833,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-economy-of-indifference/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1539,7 +1863,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/crickets/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1569,7 +1893,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/happy-tired/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1591,7 +1915,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/ick-mode/
-- generated: 2026-12-22 13:39 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1615,7 +1939,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/rain-rain-rain/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1639,7 +1963,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/antigallery/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1669,7 +1993,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-cicada-hunter/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1697,7 +2021,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/snack-the-planet/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1731,7 +2055,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/standard-weekly-meals/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1783,7 +2107,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-little-slop-for-thought/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1813,7 +2137,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/snapping-photos/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1837,7 +2161,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/el-sabado-feedo-reado/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1861,7 +2185,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/music/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1896,7 +2220,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/cheese/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1922,7 +2246,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/exercises-in-living/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1950,7 +2274,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/care-as-outlaw-behaviour/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -1978,7 +2302,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/may-day-and-thinking-about-water/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2006,7 +2330,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-month-of-poetry/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2030,7 +2354,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/what-is-robotamerica/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2068,7 +2392,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/my-colour-scheme/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2152,7 +2476,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/re-thoughts-on-minimalism-by-pinewind/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2186,7 +2510,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/whoami-a-mostly-unfancy-bio/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2220,7 +2544,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/vibing-on-the-open-web/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2255,7 +2579,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/springtime-feels/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2302,7 +2626,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-poetics-of-everyday-life/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2344,7 +2668,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-jot-ecology/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2380,7 +2704,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/routine-and-place/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2413,7 +2737,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/organised-chaos/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2443,7 +2767,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-text-cursor-zoo/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2553,7 +2877,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/preparing-for-a-real-garden/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2600,7 +2924,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/toastless-test/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2624,7 +2948,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/busy-bodies-being-busybodies/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2652,7 +2976,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/four-meditations-on-slowness-and-speed-for-a-time-obsessed-with-speed/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2686,7 +3010,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/putter-mode/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2716,7 +3040,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/new-things-i-dont-really-want/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2744,7 +3068,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/morning-treats/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2779,7 +3103,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/internet-gibberish/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2822,7 +3146,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/50-logsposts-on-bear-blog/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2846,7 +3170,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/solarpunkifying-our-home/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2887,7 +3211,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/robobestiary/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2929,7 +3253,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/no-digital-masters-no-digital-gods/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -2961,7 +3285,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/busy-week-short-list/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3005,7 +3329,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/tired-body-tired-mind/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3033,7 +3357,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/new-post/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3095,7 +3419,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/rssprint-re-i-print-my-websites/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3142,7 +3466,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/my-work-based-toolkit/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3207,7 +3531,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/robotamerica-abridged/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3246,7 +3570,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/why-lists-well-why-not/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3341,7 +3665,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/morning-folk/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3373,7 +3697,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-techno-animist/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3438,7 +3762,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-carrier-bag/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3509,7 +3833,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-craft/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3563,7 +3887,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-plot/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3612,7 +3936,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-new-aesthetic-and-feel/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3684,7 +4008,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/html-poetics/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3727,7 +4051,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/diaryland-memories/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3763,7 +4087,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/information-fatigue-first-aid/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3797,7 +4121,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-guestbook-experiment/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3819,7 +4143,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/interrupt-the-feed/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3861,7 +4185,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/i-made-a-digital-garden/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3916,7 +4240,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/how-termux-saved-me-from-my-doomscrolling-addiction/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -3966,7 +4290,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/on-craft-or-how-i-set-my-type-by-hand-but-also-use-ai/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4026,7 +4350,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/on-not-knowing/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4067,7 +4391,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/tool-farming/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4259,7 +4583,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/iamai/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4311,7 +4635,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/ritual-routine-reward-remorse-and-rejoice/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4353,7 +4677,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/analogue-love/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4416,7 +4740,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-soft-stack-ecology-what-is-that/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4454,7 +4778,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-revised-solarpunk-ai-manifesto/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4630,7 +4954,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-joy-and-intimacy-of-journaling-with-neovim/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4670,7 +4994,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-curious-case-for-lowercase-writing/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4714,7 +5038,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/list-archive-index-but-do-so-publicly/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4744,7 +5068,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/conscious-media-consumption/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -4778,7 +5102,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-little-bash-wrapper-for-mpv-or-conscious-media-consumption-part-1/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5316,7 +5640,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/re-my-blogging-workflow/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5389,7 +5713,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/specialfish/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5423,7 +5747,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/folk-the-system-caring-for-one-another-in-hard-times/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5528,7 +5852,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/conceptual-coding-and-the-dev-derive-a-philosophical-distancing-from-vibe-coding-yep-in-that-pejorative-sense/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5601,7 +5925,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-internet-is-becoming-a-digital-desert/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5625,7 +5949,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/intermittent-posting/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5659,7 +5983,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/experimental-blogging/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5726,7 +6050,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/digital-ecologies/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -5784,7 +6108,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-first-grove/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:18 UTC
 
 ---
 
@@ -6014,7 +6338,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/solar-punk-ai-manifesto/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:19 UTC
 
 ---
 
@@ -6195,7 +6519,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/solarsocial/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:19 UTC
 
 ---
 
@@ -6340,7 +6664,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/the-poetics-of-digital-gardens/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:19 UTC
 
 ---
 
@@ -6417,7 +6741,7 @@ Toast this post
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/a-poet-technologist/
-- generated: 2026-12-22 13:40 UTC
+- generated: 2026-12-23 13:19 UTC
 
 ---
 
