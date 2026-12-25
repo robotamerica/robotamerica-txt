@@ -1,10 +1,12 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/blog/
-- generated: 2026-12-24 13:27 UTC
+- generated: 2026-12-25 13:16 UTC
 
 ---
 
+* *24 Dec, 2026*
+  [some old sites, updated](https://robotameri.ca/some-old-sites-updated/)
 * *19 Nov, 2026*
   [a quick trip](https://robotameri.ca/a-quick-trip/)
 * *05 Nov, 2026*

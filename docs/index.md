@@ -2,7 +2,7 @@
 
 - seed (posts): https://robotameri.ca/archive/
 - seed (pages): https://robotameri.ca/
-- generated: 2026-12-24 13:27 UTC
+- generated: 2026-12-25 13:16 UTC
 
 ---
 
@@ -15,6 +15,7 @@
 - [manifesto.md](pages/manifesto.md) — https://robotameri.ca/manifesto/
 
 ## posts
+- [some-old-sites-updated.md](posts/some-old-sites-updated.md) — https://robotameri.ca/some-old-sites-updated/
 - [a-quick-trip.md](posts/a-quick-trip.md) — https://robotameri.ca/a-quick-trip/
 - [forty-four.md](posts/forty-four.md) — https://robotameri.ca/forty-four/
 - [scrap-language-part-2.md](posts/scrap-language-part-2.md) — https://robotameri.ca/scrap-language-part-2/
