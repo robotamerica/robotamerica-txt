@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/regressive-transhumanism-or-how-the-algorithms-shape-us/
-- generated: 2026-12-26 12:37 UTC
+- generated: 2026-12-27 12:49 UTC
 
 ---
 
