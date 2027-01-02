@@ -1,7 +1,7 @@
 # robotamerica — text mirror
 
 - source: https://robotameri.ca/on-craft-or-how-i-set-my-type-by-hand-but-also-use-ai/
-- generated: 2027-01-01 14:41 UTC
+- generated: 2027-01-02 13:14 UTC
 
 ---
 
